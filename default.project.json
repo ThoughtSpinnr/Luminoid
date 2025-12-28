@@ -1,0 +1,6 @@
+{
+	"name": "Luminoid",
+	"tree": {
+		"$path": "src"
+	}
+}

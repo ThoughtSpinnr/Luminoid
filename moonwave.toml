@@ -1,0 +1,26 @@
+gitRepoUrl = "https://github.com/ThoughtSpinnr/Luminoid"
+gitSourceBranch = "main"
+
+[docusaurus]
+tagline = "A lightweight framework for server-authoritative characters in Roblox"
+
+[[navbar.items]]
+href = "https://www.roblox.com/games/81552014159473/Luminoid-Demo"
+label = "Luminoid Demo"
+position = "right"
+
+[home]
+enabled = true
+includeReadme = true
+
+[[home.features]]
+title = "Unexploitable"
+description = "Server-authoritative character systems eliminate every character exploit in the book. Say goodbye to speed hacks, teleport hacks, client freezes, and all the rest, all without introducing any latency for your players."
+
+[[home.features]]
+title = "Unintrusive"
+description = "Luminoid makes no assumptions about your game's backend or code structure, allowing you to implement it into your game however you see fit."
+
+[[home.features]]
+title = "Lightweight"
+description = "Luminoid is lightweight and lets you make all of the decisions. It provides a clean and easy-to-use API for setting up your character sims and handles all the replication and reconciliation for you, letting you focus on making your game!"
